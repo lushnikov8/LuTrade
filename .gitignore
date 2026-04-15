@@ -1,0 +1,89 @@
+# .gitignore
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+lutradeenv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+
+# Файлы с секретами и конфигурацией
+.env
+.env.local
+.env.*.local
+config_local.py
+secrets.py
+keys.py
+
+# Логи и данные
+*.log
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Результаты торговли
+trade_result_*.json
+last_trade.json
+*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-*
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Файлы отладки
+debug_*.py
+test_*.pyc
+
+# Документация
+*.md.backup
+docs/_build/
+
+# Утилиты
+*.egg-info/
+dist/
+build/
+*.egg
+MANIFEST
+
+# Бэкапы
+*.bak
+*.backup
+*.old
+*.orig
+
+# Пользовательские настройки
+*.user
+*.local
+
+# Файлы, создаваемые при запуске
+*.pid
+*.lock
+
+# Gate.io бот специфичные файлы
+trade_history.json
+positions_cache.json
+orders_cache.json
